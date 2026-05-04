@@ -1,0 +1,12 @@
+2026-05-04 18:17:30,992 - INFO - Cliente registrado correctamente
+2026-05-04 18:17:30,992 - ERROR - Error cliente inv�lido: El nombre del cliente no puede estar vac�o
+2026-05-04 18:17:30,992 - INFO - Servicio de sala creado
+2026-05-04 18:17:30,992 - INFO - Servicio de alquiler creado
+2026-05-04 18:17:30,992 - INFO - Servicio de asesor�a creado
+2026-05-04 18:17:30,992 - ERROR - Servicio inv�lido: El costo base debe ser mayor que cero
+2026-05-04 18:17:30,993 - INFO - Reserva exitosa
+2026-05-04 18:17:30,994 - INFO - Reserva de equipo exitosa
+2026-05-04 18:17:30,994 - INFO - Reserva asesor�a exitosa
+2026-05-04 18:17:30,994 - ERROR - Reserva inv�lida: Las horas deben ser mayores a cero
+2026-05-04 18:17:30,994 - INFO - Conversi�n realizada correctamente
+2026-05-04 18:17:30,995 - INFO - Bloque finally ejecutado
